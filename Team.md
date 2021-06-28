@@ -1,4 +1,0 @@
-Guillaume
-Hugo
-Brieuc
-Amine
